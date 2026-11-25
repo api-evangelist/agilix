@@ -113,6 +113,12 @@ Published request limits.
 
 - [Agilix Rate Limits](https://apis.io/rate-limits/agilix/agilix-rate-limits/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Agilix Finops](https://apis.io/finops/agilix/agilix-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -128,18 +134,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 48.6** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 48.7** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 74.1 |
+| Discoverability | 75.0 |
 | Contract quality | 39.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 76.3 |
+| Operational transparency | 71.4 |
 | Developer ergonomics | 73.2 |
-| Access clarity | 26.3 |
+| Access clarity | 29.8 |
 
-**Agent readiness 26.1** — agent-aware
+**Agent readiness 25.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -164,6 +170,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 29.1** — Education & Research
 
